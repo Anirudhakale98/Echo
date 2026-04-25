@@ -1,0 +1,30 @@
+{
+  "name": "@workspace/backend",
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "setup": "convex dev --until-success"
+  },
+  "exports": {
+    "./convex": "./convex/*.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "@workspace/typescript-config": "workspace:*",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "1.2.22",
+    "@aws-sdk/client-secrets-manager": "3.859.0",
+    "@clerk/backend": "^2.9.2",
+    "@convex-dev/agent": "0.1.16",
+    "@convex-dev/agent-playground": "^0.0.19",
+    "@convex-dev/rag": "^0.3.5",
+    "@vapi-ai/server-sdk": "^0.10.2",
+    "ai": "4.3.19",
+    "convex": "1.25.4",
+    "convex-helpers": "0.1.100",
+    "svix": "^1.76.1",
+    "zod": "3.25.76"
+  }
+}
